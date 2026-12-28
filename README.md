@@ -124,3 +124,4 @@ npm run build   # rebuilds LiftoffLab.html
 Liftoff Lab is not affiliated with or endorsed by NASA. It uses a mission-control style and public NASA Earth and Moon
 imagery, and no NASA logos. Credits are in `THIRD_PARTY.md`.
 [🚀 Live Demo - Liftoff Lab](https://debugmaster0.github.io/liftoff-lab/)
+[🚀 Live Demo - Liftoff Lab](https://debugmaster0.github.io/liftoff-lab/index.html)
