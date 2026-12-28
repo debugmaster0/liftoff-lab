@@ -3,6 +3,8 @@
 A rocket physics lab for middle and high school students. It runs in a browser with no internet.
 
 ## Run it
+[🚀 Live Demo - Liftoff Lab](https://debugmaster0.github.io/liftoff-lab/index.html)
+
 
 Double-click **`LiftoffLab.html`**. That one file is the whole app: copy it to a USB stick, a shared drive or any computer.
 It needs a current browser with WebGL 2 (tested in Chromium, Firefox and WebKit, the engine behind Safari). It makes no
@@ -123,5 +125,3 @@ npm run build   # rebuilds LiftoffLab.html
 
 Liftoff Lab is not affiliated with or endorsed by NASA. It uses a mission-control style and public NASA Earth and Moon
 imagery, and no NASA logos. Credits are in `THIRD_PARTY.md`.
-[🚀 Live Demo - Liftoff Lab](https://debugmaster0.github.io/liftoff-lab/)
-[🚀 Live Demo - Liftoff Lab](https://debugmaster0.github.io/liftoff-lab/index.html)
