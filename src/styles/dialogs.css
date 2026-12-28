@@ -1,0 +1,71 @@
+.modal {
+  width: min(1080px, calc(100% - 32px)); max-height: calc(100% - 32px); padding: 22px 26px; overflow-y: auto;
+  background: var(--panel); color: var(--ink); border: 1px solid var(--line-2); border-radius: 4px;
+}
+.modal::backdrop { background: #02070cb8; }
+.modal-x { position: absolute; top: 6px; right: 10px; z-index: 1; font-size: 28px; color: var(--ink-2); }
+.modal h2 { margin-bottom: 6px; font-size: 28px; }
+.modal > p { color: var(--ink-2); }
+.steps { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0; counter-reset: step; }
+.steps li { flex: 1 1 200px; padding: 8px 10px; background: var(--panel-2); counter-increment: step; }
+.steps li::before { content: counter(step) ". "; color: var(--accent); }
+.concepts { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px 22px; margin: 16px 0 22px; }
+.concepts h3 { color: var(--cyan); }
+.concepts p { color: var(--ink-2); }
+.concepts code { display: block; margin-top: 3px; font: 12px var(--mono); }
+.simple { margin-top: 6px; }
+.simple li { margin: 4px 0 4px 18px; list-style: disc; color: var(--ink-2); }
+.files { width: min(560px, calc(100% - 32px)); }
+.file-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+.saved li { display: flex; justify-content: space-between; padding: 6px 0; border-top: 1px solid var(--line); }
+.saved-open:hover { color: var(--accent); }
+.saved .empty { color: var(--ink-3); }
+
+.report { padding: 0; }
+.report-head { position: relative; padding: 14px 26px; border-bottom: 4px solid var(--line); }
+.report-head.good, .report-head.warn, .report-head.bad { color: var(--ink); background: #0a2a55; }
+.report-head.good { border-color: var(--good); }
+.report-head.warn { border-color: var(--warn); }
+.report-head.bad { border-color: var(--bad); }
+.report-head p { color: #b7cbe4; }
+.report-head h2 { margin: 0; font-size: 36px; }
+.report-head .where { color: var(--ink); font-size: 18px; }
+.big-stars { position: absolute; right: 54px; top: 22px; font-size: 48px; }
+.big-stars b { color: #1c4474; }
+.big-stars b.on { color: var(--accent); }
+.report-body { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 22px; padding: 16px 26px; }
+.why { padding: 12px 14px; background: var(--panel-2); }
+.why h3 { font-size: 23px; }
+.why p { margin: 5px 0; }
+.why .deep { color: var(--cyan); font-size: 15px; }
+.why .fix b { color: var(--accent); }
+.why .btn { margin-top: 6px; }
+.also { color: var(--ink-2); font-size: 14px; }
+.fixed-banner { margin-bottom: 10px; padding: 8px 12px; border: 1px solid var(--good); }
+.goals { margin: 10px 0; }
+.goals li { padding: 2px 0; color: var(--ink-3); }
+.goals b { display: inline-block; width: 22px; }
+.goals .ok { color: var(--ink); }
+.goals .ok b { color: var(--good); }
+.facts div { display: flex; justify-content: space-between; gap: 12px; padding: 3px 0; border-top: 1px solid var(--line); font-size: 14px; }
+.facts dt { color: var(--ink-3); }
+.facts dd { text-align: right; }
+.report-charts h3 { margin-bottom: 4px; }
+.report-foot { position: sticky; bottom: 0; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; padding: 12px 26px; background: var(--panel); border-top: 1px solid var(--line); }
+@media (max-width: 860px) { .report-body { grid-template-columns: minmax(0, 1fr); } }
+
+.chart { margin-bottom: 8px; }
+.chart figcaption { display: flex; justify-content: space-between; font-weight: 600; }
+.chart figcaption small { color: var(--ink-3); font-weight: 400; }
+.plot { position: relative; }
+.plot svg { width: 100%; }
+.plot text { fill: var(--ink-3); font-size: 11px; }
+.plot .grid { stroke: #182b3b; }
+.plot .axis { stroke: var(--line-2); }
+.plot .series { fill: none; stroke: #3987e5; stroke-width: 2; stroke-linejoin: round; }
+.plot .mark { stroke: var(--line-2); stroke-dasharray: 3 3; }
+.plot .cursor path { stroke: var(--ink-2); }
+.plot .cursor circle { fill: #3987e5; stroke: var(--panel); stroke-width: 2; }
+.tip { position: absolute; top: 4px; padding: 2px 7px; background: #071018; border: 1px solid var(--line-2); font-size: 12px; white-space: nowrap; pointer-events: none; }
+.chart-table { width: 100%; font: 12px var(--mono); text-align: right; }
+.chart-table th { color: var(--ink-3); font-weight: 400; }
